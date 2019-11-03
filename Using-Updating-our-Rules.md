@@ -22,5 +22,7 @@ This has to be set as json, as that is what Discord webhooks accepts when you fo
 
 ### 4th Red Box
 This is just where your code goes, json can be quite finnicky, but here are some helpful links.
+
 Play around with json yourself in real time: https://leovoel.github.io/embed-visualizer/
 Discord webhook official documentation: https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks
+More detailed resource: https://birdie0.github.io/discord-webhooks-guide/services/ifttt.html
