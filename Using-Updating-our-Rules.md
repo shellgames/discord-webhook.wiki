@@ -6,7 +6,7 @@ _(A simple walk through, for my fellow staff members)_
 Webhooks are essentially taking json(the language you have to use to prettify this), and passing it through Discord.
 I use postman to achieve this, it's free.
 
-![](https://imgur.com/a/4GhLBGm)
+https://imgur.com/a/4GhLBGm
 
 Here is a sample, and I will go through the red boxes from top to bottom. (The red line is me removing our webhook url)
 
